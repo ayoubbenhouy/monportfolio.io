@@ -1,0 +1,112 @@
+body {
+    margin: 0;
+    background-color: #220129;
+    color: white;
+}
+
+@font-face {
+    font-family: "MaPolice";
+    src: url("police/FairfaxBold.ttf");
+}
+
+h1, h2, p {
+    font-family: "MaPolice", sans-serif;
+    margin: 0;
+}
+
+h1, h2 {
+    font-size: 22px;
+}
+
+.video-fond {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    z-index: 0;
+}
+
+.grille {
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    gap: 20px;
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+    position: relative;
+    z-index: 1;
+}
+
+.carre, .rectangle {
+    background-color: #142c4a;
+    border: 2px solid white;
+    border-radius: 20px;
+    padding: 20px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.carre {
+    height: 240px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.rectangle {
+    min-height: 240px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 12px;
+}
+
+.ligne-projets {
+    grid-column: 1 / 3;
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    gap: 20px;
+}
+
+.ligne-projets .carre {
+    height: auto;
+    min-height: 450px;
+}
+
+.carre img {
+    width: 60px;
+}
+
+.carre .photo {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 25%;
+    border: 5px solid #0d2c83;
+    box-shadow: 0 0 0 4px white;
+    box-sizing: border-box;
+    filter: sepia(20%);
+}
+
+.jardinlysphoto {
+    width: 350px;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+a {
+    color: white;
+}
+
+.lien-jardinlys {
+    text-decoration: none;
+}
+
+.lien-jardinlys:hover {
+    background-color: rgb(100, 100, 100);
+}
