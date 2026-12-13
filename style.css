@@ -1,0 +1,127 @@
+@font-face {
+    font-family: "MaPolice";
+    src: url("police/PixelOperatorSC.ttf");
+}
+
+body {
+    margin: 0;
+    background-color: #220129;
+    color: white;
+    font-family: "MaPolice", sans-serif;
+}
+
+h1, h2, p {
+    margin: 0;
+    font-size: 20px
+}
+
+h1, h2 {
+    font-size: 30px;
+}
+
+/* Vidéo de fond */
+
+.video-fond {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Organisation de la page */
+
+.grille {
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    gap: 20px;
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px;
+    position: relative;
+}
+
+/* Cartes */
+
+.carre {
+    background-color: #1c0237;
+    border: 2px solid white;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    box-sizing: border-box;
+    min-height: 240px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.rectangle {
+    background-color: #380f3b;
+    border: 2px solid white;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: left;
+    box-sizing: border-box;
+    min-height: 240px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Partie projets */
+
+.ligne-projets {
+    grid-column: 1 / 3;
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    gap: 20px;
+}
+
+.ligne-projets .carre {
+    min-height: 450px;
+}
+
+/* Images */
+
+.carre img {
+    width: 60px;
+}
+
+#certif {
+    width: 30%;
+    border-radius: 10%;
+}
+
+.carre .photo {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid white;
+}
+
+.jardinlysphoto {
+    width: 350px;
+    max-width: 100%;
+}
+
+/* Liens */
+
+a {
+    color: white;
+}
+
+.lien-jardinlys {
+    text-decoration: none;
+}
+
+.lien-jardinlys:hover {
+    background-color: gray;
+}
