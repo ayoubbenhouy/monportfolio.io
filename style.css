@@ -125,3 +125,36 @@ a {
 .lien-jardinlys:hover {
     background-color: gray;
 }
+@media (max-width: 768px) {
+
+    .grille {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        margin: 10px auto;
+        padding: 10px;
+    }
+
+    .ligne-projets {
+        grid-column: 1 / -1;
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .carre,
+    .ligne-projets .carre,
+    .rectangle {
+        min-height: auto;
+    }
+
+    h1, h2 {
+        font-size: 24px;
+    }
+
+    p {
+        font-size: 18px;
+    }
+
+    #certif {
+        width: 60%;
+    }
+}
